@@ -1,6 +1,6 @@
 # Sashimson
 
-[**Sashimson**](https://www.sashimson.com/) ist eine Webdesign- und Werbeagentur aus Salzburg für Manufakturen und Familienunternehmen aus Österreich und Deutschland.
+[**Sashimson**](https://www.sashimson.com/) ist eine Webdesign- und Werbeagentur aus Salzburg für Unternehmen aus Österreich und Deutschland.
 
 # Offizielle Brand-Assets von Sashimson
 
